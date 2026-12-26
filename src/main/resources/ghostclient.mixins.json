@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.ghost.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GuiHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
