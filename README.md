@@ -4,9 +4,7 @@ Client-side Minecraft utility mod. Requires Java 21, Fabric Loader 0.18.x, and F
 
 ## Build
 
-Every push to `main` is built by GitHub Actions; download the JAR from the run's artifacts. Locally, install Gradle 9.2+ and run `gradle build`.
-
-The distributable JAR is written to `build/libs/ghost-client-1.0.0.jar`.
+Install Gradle 9.2+ and run `gradle build`. The JAR is written to `build/libs/ghost-client-1.0.0.jar`.
 
 ## Install
 
