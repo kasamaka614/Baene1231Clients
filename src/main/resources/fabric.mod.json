@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
-  "id": "baene1231clients",
+  "id": "ghostclient",
   "version": "${version}",
-  "name": "Baene1231Clients",
-  "description": "A clean black-and-white client-side quality-of-life mod.",
-  "authors": ["Baene1231"],
-  "contact": {
-    "sources": "https://github.com/kasamaka614/Baene1231Clients"
-  },
+  "name": "Ghost Client",
+  "description": "A configurable client-side utility suite for Minecraft 1.21.11.",
+  "authors": [
+    "terrible mouse"
+  ],
+  "contact": {},
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "com.baene1231.client.BaeneClient"
+      "dev.ghost.client.GhostClient"
     ]
   },
   "depends": {
-    "fabricloader": ">=0.20.1",
-    "minecraft": "26.4",
-    "java": ">=25",
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
     "fabric-api": "*"
-  }
+  },
+  "mixins": [
+    "ghostclient.mixins.json"
+  ]
 }
